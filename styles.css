@@ -1,4 +1,68 @@
-h1 {
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norse-Bold.woff2') format('woff2'),
+        url('fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
     font-family: sans-serif;
-    color: green;
+    min-height: 100vh;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background-image: url("images/hero-image.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+
+.odin-logo {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding:1rem;
+    margin-top: 22vh;
+}
+
+.odin-logo img {
+    height: 6rem;
+    width: auto
+}
+
+.odin-logo span {
+    font-family: 'Norse', sans-serif;
+    font-weight: bold;
+    font-size: 5.5rem;
+    color: white;
+}
+
+.photo-credit {
+    text-align: center;
+    font-size: 0.85rem;
+    padding-bottom: 1rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.photo-credit a {
+    color: inherit;
 }
